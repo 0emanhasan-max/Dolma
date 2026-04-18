@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dolma</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Cairo', sans-serif;
+    direction: rtl;
+    background-color: #fdf8f5;
+    color: #5a4a42;
+}
+
+/* الهيدر */
+header {
+    height: 100vh;
+    background: linear-gradient(rgba(255,255,255,0.7), rgba(255,255,255,0.7)),
+    url('https://images.unsplash.com/photo-1498579809087-ef1e558fd1da');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+header h1 {
+    font-size: 55px;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 18px;
+    margin: 10px 0 20px;
+}
+
+/* زرار */
+.btn {
+    padding: 12px 25px;
+    border: none;
+    background: #d8a7a0;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #c48f88;
+}
+
+/* سيكشن */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* منيو */
+.menu {
+    max-width: 500px;
+    margin: auto;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed #d8a7a0;
+    padding: 10px 0;
+}
+
+/* ورد */
+.flowers {
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+/* الفوتر */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #f3e7e3;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Dolma</h1>
+    <p>صُنع بكل حب ودفء</p>
+
+    <a href="#menu">
+        <button class="btn"> المنيو</button>
+    </a>
+
+    <br><br>
+
+    <a href="https://wa.me/201000000000" target="_blank">
+        <button class="btn">اطلب واتساب</button>
+    </a>
+</header>
+
+<section id="menu">
+    <div class="flowers">🌷🌹🌷</div>
+    <h2>المنيو</h2>
+
+    <div class="menu">
+
+        <div class="item">
+            <span>دولما</span>
+            <span>80 جنيه</span>
+        </div>
+
+        <div class="item">
+            <span>مكرونة وايت صوص</span>
+            <span>70 جنيه</span>
+        </div>
+
+        <div class="item">
+            <span>فراخ مشوية</span>
+            <span>95 جنيه</span>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>📞 01000000000</p>
+</footer>
+
+</body>
+</html>
